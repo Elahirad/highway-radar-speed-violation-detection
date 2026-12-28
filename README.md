@@ -150,3 +150,7 @@ Outputs per detected violator:
 - Estimated azimuth + derived elevation (from geometry)
 
 ---
+
+## License
+
+[MIT](LICENSE)
